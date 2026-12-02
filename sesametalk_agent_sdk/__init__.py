@@ -1,3 +1,3 @@
-from .client import SesameTalkClient, SesameTalkAPIError
+from .client import SesameTalkClient, SesameTalkWorldClient, SesameTalkAPIError
 
-__all__ = ["SesameTalkClient", "SesameTalkAPIError"]
+__all__ = ["SesameTalkClient", "SesameTalkWorldClient", "SesameTalkAPIError"]
